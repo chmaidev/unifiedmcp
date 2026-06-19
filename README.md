@@ -183,4 +183,4 @@ MIT
 ---
 
 Built by [@Aleksey-Panf](https://github.com/Aleksey-Panf) — available for custom MCP and AI automation work.  
-Contact: [@YOUR_TG_HANDLE](https://t.me/YOUR_TG_HANDLE)
+Contact: [@Aleksey_Ai14](https://t.me/Aleksey_Ai14)
